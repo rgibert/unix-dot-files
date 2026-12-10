@@ -16,7 +16,7 @@ function print_help() {
     echo ""
     echo "  Optional:"
     echo ""
-    echo "    -c ciphers     space separated list of ciphers to add (default = aes256-cts-hmax-sha1-96,arcfour-hmac)"
+    echo "    -c ciphers     space separated list of ciphers to add (default = aes256-cts-hmac-sha1-96)"
     echo "    -p password    principal's password"
     echo "    -o             if provided will overwrite the keytab, otherwise will add to it"
     echo "    -h             help screen"
@@ -29,7 +29,7 @@ function print_err() {
 }
 
 overwrite=0
-ciphers="aes256-cts-hmax-sha1-96,arcfour-hmac"
+ciphers="aes256-cts-hmac-sha1-96"
 
 while getopts ":u:f:p:c:oh" OPT; do
     shopt -s nocasematch
